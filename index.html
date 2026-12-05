@@ -6,7 +6,7 @@
 <title>Sport Variety — Sports & Motors Hub</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Bebas+Neue&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261205">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="description" content="Live scores, F1 standings, hypercar reviews, and breaking sports news. Where speed meets glory.">
 <meta property="og:title" content="Sport Variety — Sports & Motors Hub">
@@ -34,7 +34,7 @@
     <li><a href="news.html">News</a></li>
     <li><a href="athletes.html">Athletes</a></li>
   </ul>
-  <form class="nav-search" onsubmit="return doSearch(event)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input type="search" id="nav-search-input" placeholder="Search..." aria-label="Search site"></form><a href="scores.html" class="live-badge"><div class="dot"></div>24 Live</a>
+  <form class="nav-search" onsubmit="return doSearch(event)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input type="search" id="nav-search-input" placeholder="Search..." aria-label="Search site"></form><a href="scores.html" class="live-badge"><div class="dot"></div>Live Scores</a>
   <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu"><span></span><span></span><span></span></button>
 </nav>
 <div class="mobile-menu" id="mobile-menu">
@@ -51,30 +51,7 @@
   <div class="ticker-tag">BREAKING</div>
   <div style="overflow:hidden;flex:1">
     <div class="ticker-items">
-      <span class="tick">FIFA World Cup 2026: Messi breaks all-time scoring record — Argentina 3-0 Canada in Group C opener at MetLife</span><span class="tick-sep">|</span>
-      <span class="tick">NBA Finals: OKC Thunder lead Boston Celtics 3-2 — SGA drops 41 in Game 5 classic at TD Garden</span><span class="tick-sep">|</span>
-      <span class="tick">F1 Canadian GP: Lando Norris on pole — McLaren lock out front row with Piastri 0.08s back</span><span class="tick-sep">|</span>
-      <span class="tick">FIFA World Cup 2026: England 2-0 Serbia — Bellingham opens, Saka seals it in Group C</span><span class="tick-sep">|</span>
-      <span class="tick">Tennis: Carlos Alcaraz wins French Open 2026 — beats Sinner 7-5 6-4 in four-set Paris final</span><span class="tick-sep">|</span>
-      <span class="tick">F1 2026: George Russell leads Championship — 178pts after 7 rounds, Mercedes dominant</span><span class="tick-sep">|</span>
-      <span class="tick">FIFA World Cup 2026: Brazil 3-0 Croatia — Vinicius Jr hat-trick stuns packed MetLife Stadium</span><span class="tick-sep">|</span>
-      <span class="tick">NBA: Shai Gilgeous-Alexander named 2025-26 MVP — Thunder superstar wins by record margin</span><span class="tick-sep">|</span>
-      <span class="tick">MotoGP: Marc Marquez wins at Mugello — first Italian GP victory since his 2019 comeback</span><span class="tick-sep">|</span>
-      <span class="tick">Bugatti Tourbillon: First customer deliveries confirmed Q4 2026 — 1,800hp V16 hypercar fully sold out</span><span class="tick-sep">|</span>
-      <span class="tick">FIFA World Cup 2026: Germany 1-1 Japan — Kawasaki stunner denies Die Mannschaft in final minutes</span><span class="tick-sep">|</span>
-      <span class="tick">Wimbledon 2026: Draw confirmed — Djokovic vs Alcaraz potential final, play begins June 30</span><span class="tick-sep">|</span>
-      <span class="tick">FIFA World Cup 2026: Messi breaks all-time scoring record — Argentina 3-0 Canada in Group C opener at MetLife</span><span class="tick-sep">|</span>
-      <span class="tick">NBA Finals: OKC Thunder lead Boston Celtics 3-2 — SGA drops 41 in Game 5 classic at TD Garden</span><span class="tick-sep">|</span>
-      <span class="tick">F1 Canadian GP: Lando Norris on pole — McLaren lock out front row with Piastri 0.08s back</span><span class="tick-sep">|</span>
-      <span class="tick">FIFA World Cup 2026: England 2-0 Serbia — Bellingham opens, Saka seals it in Group C</span><span class="tick-sep">|</span>
-      <span class="tick">Tennis: Carlos Alcaraz wins French Open 2026 — beats Sinner 7-5 6-4 in four-set Paris final</span><span class="tick-sep">|</span>
-      <span class="tick">F1 2026: George Russell leads Championship — 178pts after 7 rounds, Mercedes dominant</span><span class="tick-sep">|</span>
-      <span class="tick">FIFA World Cup 2026: Brazil 3-0 Croatia — Vinicius Jr hat-trick stuns packed MetLife Stadium</span><span class="tick-sep">|</span>
-      <span class="tick">NBA: Shai Gilgeous-Alexander named 2025-26 MVP — Thunder superstar wins by record margin</span><span class="tick-sep">|</span>
-      <span class="tick">MotoGP: Marc Marquez wins at Mugello — first Italian GP victory since his 2019 comeback</span><span class="tick-sep">|</span>
-      <span class="tick">Bugatti Tourbillon: First customer deliveries confirmed Q4 2026 — 1,800hp V16 hypercar fully sold out</span><span class="tick-sep">|</span>
-      <span class="tick">FIFA World Cup 2026: Germany 1-1 Japan — Kawasaki stunner denies Die Mannschaft in final minutes</span><span class="tick-sep">|</span>
-      <span class="tick">Wimbledon 2026: Draw confirmed — Djokovic vs Alcaraz potential final, play begins June 30</span><span class="tick-sep">|</span>
+      <span class="tick">Loading the latest headlines…</span><span class="tick-sep">|</span>
     </div>
   </div>
 </div>
@@ -83,7 +60,7 @@
   <div class="hero-bg"></div>
   <div class="hero-ov"></div>
   <div class="hero-body">
-    <div class="hero-chip">FIFA World Cup 2026 — Group Stage Underway</div>
+    <div class="hero-chip" id="hero-chip">Live Scores — Updated Every Minute</div>
     <h1>Where<br>Speed<br>Meets <em>Glory</em></h1>
     <p class="hero-sub">Live scores, F1 standings, hypercar reviews, and breaking sports news — everything that moves fast, all in one place.</p>
     <div class="btn-row">
@@ -92,9 +69,9 @@
     </div>
   </div>
   <div class="hero-floats">
-    <div class="hfc"><div class="hfc-n">24</div><div class="hfc-l">Live Now</div></div>
-    <div class="hfc"><div class="hfc-n">847</div><div class="hfc-l">Stories</div></div>
-    <div class="hfc"><div class="hfc-n">2026</div><div class="hfc-l">F1 Season</div></div>
+    <div class="hfc"><div class="hfc-n" id="hf-live">—</div><div class="hfc-l">Live Now</div></div>
+    <div class="hfc"><div class="hfc-n">6</div><div class="hfc-l">Leagues Tracked</div></div>
+    <div class="hfc"><div class="hfc-n" id="hf-season">2026</div><div class="hfc-l">F1 Season</div></div>
   </div>
 </div>
 
@@ -109,33 +86,10 @@
     <button class="stab" onclick="filterSc('football',this)">Football</button>
     <button class="stab" onclick="filterSc('basketball',this)">Basketball</button>
     <button class="stab" onclick="filterSc('f1',this)">F1</button>
-    <button class="stab" onclick="filterSc('tennis',this)">Tennis</button>
+    <button class="stab" onclick="filterSc('nfl',this)">NFL</button>
   </div>
   <div class="scores-wrap" id="sc-grid">
-    <div class="sc anim" data-sp="f1">
-      <div class="sc-top"><span class="sc-sport">F1 — Canadian GP Lap 38/70</span><span class="sc-status s-live">LIVE</span></div>
-      <div class="sc-teams"><div class="sc-row"><span class="sc-name">L. Norris</span><span class="sc-score">P1</span></div><div class="sc-div"></div><div class="sc-row"><span class="sc-name">O. Piastri</span><span class="sc-score sc-score-2">P2</span></div></div>
-    </div>
-    <div class="sc anim" data-sp="football">
-      <div class="sc-top"><span class="sc-sport">World Cup 2026 — Group C 73'</span><span class="sc-status s-live">LIVE</span></div>
-      <div class="sc-teams"><div class="sc-row"><span class="sc-name">Argentina</span><span class="sc-score">2</span></div><div class="sc-div"></div><div class="sc-row"><span class="sc-name">Mexico</span><span class="sc-score sc-score-2">1</span></div></div>
-    </div>
-    <div class="sc anim" data-sp="basketball">
-      <div class="sc-top"><span class="sc-sport">NBA Finals Game 5 — Q4 8:14</span><span class="sc-status s-live">LIVE</span></div>
-      <div class="sc-teams"><div class="sc-row"><span class="sc-name">OKC Thunder</span><span class="sc-score">102</span></div><div class="sc-div"></div><div class="sc-row"><span class="sc-name">Boston Celtics</span><span class="sc-score sc-score-2">98</span></div></div>
-    </div>
-    <div class="sc anim" data-sp="football">
-      <div class="sc-top"><span class="sc-sport">World Cup 2026 — Group C</span><span class="sc-status s-ft">FT</span></div>
-      <div class="sc-teams"><div class="sc-row"><span class="sc-name">England</span><span class="sc-score">2</span></div><div class="sc-div"></div><div class="sc-row"><span class="sc-name">Serbia</span><span class="sc-score sc-score-2">0</span></div></div>
-    </div>
-    <div class="sc anim" data-sp="football">
-      <div class="sc-top"><span class="sc-sport">World Cup 2026 — Group D</span><span class="sc-status s-ft">FT</span></div>
-      <div class="sc-teams"><div class="sc-row"><span class="sc-name">Brazil</span><span class="sc-score">3</span></div><div class="sc-div"></div><div class="sc-row"><span class="sc-name">Croatia</span><span class="sc-score sc-score-2">0</span></div></div>
-    </div>
-    <div class="sc anim" data-sp="tennis">
-      <div class="sc-top"><span class="sc-sport">Wimbledon 2026 — Round 1</span><span class="sc-status s-up">UPCOMING</span></div>
-      <div class="sc-teams"><div class="sc-row"><span class="sc-name">N. Djokovic</span><span class="sc-score" style="color:var(--muted);font-size:20px">VS</span></div><div class="sc-div"></div><div class="sc-row"><span class="sc-name">Qualifier</span><span class="sc-score" style="color:var(--dim);font-size:14px">Jun 30</span></div></div>
-    </div>
+    <div class="sc-empty">Loading live scores…</div>
   </div>
 </div>
 
@@ -177,18 +131,8 @@
 <!-- MOTOR BAR -->
 <div class="motor-bar">
   <div class="mb-tag">MOTORSPORT</div>
-  <div class="mb-items">
-    <span class="mb-item">George Russell leads 2026 F1 Championship — 178pts after 7 rounds, Mercedes dominant</span>
-    <span class="mb-item">|</span>
-    <span class="mb-item">Lando Norris on pole for Canadian GP — McLaren lock out front row, Piastri 0.08s back</span>
-    <span class="mb-item">|</span>
-    <span class="mb-item">Bugatti Tourbillon customer deliveries confirmed Q4 2026 — 1,800hp V16 sold out</span>
-    <span class="mb-item">|</span>
-    <span class="mb-item">MotoGP: Marquez wins at Mugello — first Italian GP victory since his 2019 comeback</span>
-    <span class="mb-item">|</span>
-    <span class="mb-item">George Russell leads 2026 F1 Championship — 178pts after 7 rounds, Mercedes dominant</span>
-    <span class="mb-item">|</span>
-    <span class="mb-item">Lando Norris on pole for Canadian GP — McLaren lock out front row, Piastri 0.08s back</span>
+  <div class="mb-items" id="motor-items">
+    <span class="mb-item">Loading the latest motorsport news…</span>
   </div>
 </div>
 
@@ -196,34 +140,28 @@
 <div class="f1-wrap" id="f1">
   <div class="f1-inner">
     <div class="sec-head">
-      <div class="sec-ttl">Formula <em>1</em> — 2026</div>
+      <div class="sec-ttl">Formula <em>1</em> — <span id="f1-season">2026</span></div>
       <a href="https://www.formula1.com" target="_blank" class="sec-lnk">F1.com</a>
     </div>
     <div class="f1-grid">
       <div class="f1-hero">
         <div class="f1-img-w"><img src="https://images.unsplash.com/photo-1541773367477-8de59db53c52?w=1200&q=80" alt="Formula 1 car on track"></div>
         <div class="f1-ov"></div>
-        <div class="f1-badge">Race Weekend</div>
+        <div class="f1-badge">Latest Result</div>
         <div class="f1-content">
-          <div style="font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent)">Round 8 — Canadian Grand Prix, Montreal</div>
-          <h3>Norris Takes Pole On Streets Of Montreal</h3>
-          <p>Lando Norris produced a blistering 1:12.380 at Circuit Gilles Villeneuve, edging out teammate Oscar Piastri by just 0.08 seconds. McLaren lock out the front row as they target their third consecutive race win of the 2026 season.</p>
-          <div class="f1-nums">
-            <div><div class="f1-nv">P1</div><div class="f1-nk">Grid Position</div></div>
-            <div><div class="f1-nv">1:12.3</div><div class="f1-nk">Lap Time</div></div>
-            <div><div class="f1-nv">+0.08s</div><div class="f1-nk">Gap to P2</div></div>
+          <div id="f1-race-label" style="font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent)">Latest Grand Prix</div>
+          <h3 id="f1-race-title">Loading the latest race result…</h3>
+          <p id="f1-race-desc">Results and championship standings update automatically after every Grand Prix.</p>
+          <div class="f1-nums" id="f1-race-nums">
+            <div><div class="f1-nv">—</div><div class="f1-nk">Winner</div></div>
+            <div><div class="f1-nv">—</div><div class="f1-nk">Race Time</div></div>
+            <div><div class="f1-nv">—</div><div class="f1-nk">Gap to P2</div></div>
           </div>
         </div>
       </div>
       <div class="f1-stand" id="f1-standings">
-        <div class="stand-hd">2026 Drivers Championship — Rnd 8</div>
-        <div class="srow"><div class="spos p1">1</div><div><div class="sdrv-n">George Russell</div><div class="sdrv-t"><span class="tdot" style="background:#27F4D2"></span>Mercedes</div></div><div class="spts">178</div><div class="schg same">—</div></div>
-        <div class="srow"><div class="spos p2">2</div><div><div class="sdrv-n">Kimi Antonelli</div><div class="sdrv-t"><span class="tdot" style="background:#27F4D2"></span>Mercedes</div></div><div class="spts">142</div><div class="schg same">—</div></div>
-        <div class="srow"><div class="spos p3">3</div><div><div class="sdrv-n">Max Verstappen</div><div class="sdrv-t"><span class="tdot" style="background:#3671C6"></span>Red Bull</div></div><div class="spts">131</div><div class="schg up">+1</div></div>
-        <div class="srow"><div class="spos">4</div><div><div class="sdrv-n">Lando Norris</div><div class="sdrv-t"><span class="tdot" style="background:#FF8000"></span>McLaren</div></div><div class="spts">124</div><div class="schg same">—</div></div>
-        <div class="srow"><div class="spos">5</div><div><div class="sdrv-n">Lewis Hamilton</div><div class="sdrv-t"><span class="tdot" style="background:#E8002D"></span>Ferrari</div></div><div class="spts">108</div><div class="schg up">+1</div></div>
-        <div class="srow"><div class="spos">6</div><div><div class="sdrv-n">Oscar Piastri</div><div class="sdrv-t"><span class="tdot" style="background:#FF8000"></span>McLaren</div></div><div class="spts">101</div><div class="schg same">—</div></div>
-        <div class="srow"><div class="spos">7</div><div><div class="sdrv-n">Charles Leclerc</div><div class="sdrv-t"><span class="tdot" style="background:#E8002D"></span>Ferrari</div></div><div class="spts">97</div><div class="schg same">—</div></div>
+        <div class="stand-hd">Drivers Championship</div>
+        <div class="sc-empty">Loading standings…</div>
       </div>
     </div>
   </div>
@@ -311,14 +249,14 @@
     <a href="news.html" class="sec-lnk">All News</a>
   </div>
   <div class="news-grid">
-    <a class="nmain" href="news.html" style="text-decoration:none;color:var(--text)">
-      <div class="nm-img"><img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1200&q=80" alt="Football stadium"></div>
+    <a class="nmain" id="top-story" href="article-hamilton-ferrari-sf26.html" style="text-decoration:none;color:var(--text)">
+      <div class="nm-img"><img id="top-story-img" src="https://images.unsplash.com/photo-1541773367477-8de59db53c52?w=1200&q=80" alt="Formula 1 car on track"></div>
       <div class="nm-ov"></div>
       <div class="nm-body">
-        <div class="nm-tag">FIFA World Cup 2026 — Group C, MetLife Stadium</div>
-        <h3>Messi Breaks All-Time World Cup Record In Stunning US Opener</h3>
-        <p>Lionel Messi scored twice against Canada to surpass his own record and become the all-time World Cup top scorer with 15 goals. Argentina cruised to a 3-0 win in their Group C opener, with Lautaro Martinez adding the third — a flawless start to the defence of their title.</p>
-        <div class="nm-byline">By Marco Silva — Jun 15, 2026 — 5 min read</div>
+        <div class="nm-tag" id="top-story-tag">Formula 1 — Feature</div>
+        <h3 id="top-story-title">Lewis Hamilton and Ferrari Unveil the SF-26 — A New Era Begins in Maranello</h3>
+        <p id="top-story-desc">Inside the car that carries Ferrari's hopes and Hamilton's quest for an eighth world title.</p>
+        <div class="nm-byline" id="top-story-byline">Sport Variety Feature</div>
       </div>
     </a>
     <div class="news-list">
@@ -448,6 +386,6 @@
   </div>
 </footer>
 
-<script src="script.js"></script>
+<script src="script.js?v=20261205"></script>
 </body>
 </html>
